@@ -26,7 +26,7 @@ usage from btrfs quota accounting (simple quotas, Linux 6.7+) instead of
 recursively walking every snapshot on every stats pass
 ([containerd#13967](https://github.com/containerd/containerd/issues/13967)).
 
-Overlay revisions use `-r100` so they always win over the matching `::gentoo`
+Overlay revisions start at `-r100` (bumped as `-r101`, ...) so they always win over the matching `::gentoo`
 revision. `containerd --version` shows the revision as `<git sha>+qgroup1`,
 where `PATCHSET_ID` is bumped whenever the patch changes.
 
