@@ -35,7 +35,7 @@ DEPEND="
 "
 # recommended minimum version of runc is found in script/setup/runc-version
 RDEPEND="${DEPEND}
-	>=app-containers/runc-1.4.3[apparmor?,seccomp?]
+	>=app-containers/runc-1.5.2[apparmor?,seccomp?]
 	selinux? ( sec-policy/selinux-docker )
 "
 BDEPEND="
